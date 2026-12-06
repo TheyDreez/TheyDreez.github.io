@@ -216,6 +216,24 @@
                                 <span class="stamp-badge" style="border-color: #10B981; color: #10B981;">OPEN SOURCE &middot; LIVE 24/7</span>
                             </div>
                             <h4>CANTAVAGA (OPEN SOURCE JOB RADAR &amp; API)</h4>
+
+                            <!-- Interactive Visual Showcase -->
+                            <div class="project-visual-preview">
+                                <div class="preview-hero-wrapper" onclick="window.openGalleryLightbox('cantavaga', 0)" title="Click to expand / Clique para ampliar">
+                                    <img src="assets/cantavaga_banner.gif" alt="CantaVaga - Pixel Art Mascots (Amarelinha & Azulao) on Job Radar" class="preview-hero-img" id="cantavaga-preview-img" style="image-rendering: pixelated;">
+                                    <div class="expand-badge">
+                                        <span>⛶</span>
+                                        <span data-i18n="expand_click">Click to expand</span>
+                                    </div>
+                                </div>
+                                <div class="preview-thumbs">
+                                    <img src="assets/cantavaga_banner.gif" alt="CantaVaga Pixel Art Banner" class="thumb-mini active" onclick="window.selectGalleryItemCustom('cantavaga', 0)" title="CantaVaga Mascots: Amarelinha & Azulao (Animated Pixel Art)">
+                                    <img src="assets/cantavaga_live_showcase.png" alt="CantaVaga Live Production Telemetry" class="thumb-mini" onclick="window.selectGalleryItemCustom('cantavaga', 1)" title="Live Production Telemetry (/health), Bot UX & Outbox Pipeline">
+                                    <img src="assets/cantavaga_amarelinha.gif" alt="Amarelinha Mascot" class="thumb-mini" onclick="window.selectGalleryItemCustom('cantavaga', 2)" title="Amarelinha Mascot (Pixel Art Sprite)">
+                                    <img src="assets/cantavaga_azulao.gif" alt="Azulao Mascot" class="thumb-mini" onclick="window.selectGalleryItemCustom('cantavaga', 3)" title="Azulao Mascot (Pixel Art Sprite)">
+                                </div>
+                            </div>
+
                             <p class="desc" data-i18n="proj_vaguinhas_desc">A 24/7 open-source job radar and JSON API for Telegram and WhatsApp, actively serving a tech community of roughly 200 users across Brazilian, USD/EUR remote, and European relocation roles. Engineered with a durable PostgreSQL Outbox (FOR UPDATE SKIP LOCKED), anti-SSRF validation with IPv4/IPv6 DNS pinning, LGPD contact sanitization, Traffic Guard admission control, and 47+ automated tests.</p>
                             <div class="tech-stack">Node.js 22, PostgreSQL (Supabase), Telegram Bot API, Baileys, Outbox Pattern, Anti-SSRF DNS Pinning, Docker, Render, node:test</div>
                             <div class="status" data-i18n="proj_vaguinhas_status">Status: Live in Production (~200 community users &middot; Render + Supabase)<br><span style="color: var(--c-ink-muted); font-family: var(--font-body); font-size: 0.85rem; display: block; margin-top: 6px; font-weight: 500;" data-i18n="proj_vaguinhas_status_2">Open Source &bull; 47+ Automated Tests &bull; Anti-SSRF DNS Pinning &bull; LGPD Sanitization</span></div>
@@ -843,11 +861,34 @@
                     titleEn: 'Knowledge Engineering, Vector Indexing Pipeline & Privacy Architecture',
                     titlePt: 'Engenharia do Conhecimento, Pipeline de Indexação Vetorial & Privacidade'
                 }
+            ],
+            cantavaga: [
+                {
+                    src: 'assets/cantavaga_banner.gif',
+                    titleEn: 'CantaVaga - Animated Pixel Art Banner (Amarelinha & Azulao on the Live Job Radar)',
+                    titlePt: 'CantaVaga - Banner Pixel Art Animado (Amarelinha & Azulão no Radar de Vagas)'
+                },
+                {
+                    src: 'assets/cantavaga_live_showcase.png',
+                    titleEn: 'CantaVaga in Production - Real /health Telemetry, Bot Single-Message UX & PostgreSQL Outbox Pipeline',
+                    titlePt: 'CantaVaga em Produção - Telemetria Real /health, UX do Bot & Pipeline PostgreSQL Outbox'
+                },
+                {
+                    src: 'assets/cantavaga_amarelinha.gif',
+                    titleEn: 'Amarelinha - CantaVaga Mascot (Animated Pixel Art)',
+                    titlePt: 'Amarelinha - Mascote do CantaVaga (Pixel Art Animada)'
+                },
+                {
+                    src: 'assets/cantavaga_azulao.gif',
+                    titleEn: 'Azulao - CantaVaga Mascot (Animated Pixel Art)',
+                    titlePt: 'Azulão - Mascote do CantaVaga (Pixel Art Animada)'
+                }
             ]
         };
 
         const heroMap = {
             itsm: 'cbi-preview-img',
+            cantavaga: 'cantavaga-preview-img',
             cribum: 'cribum-preview-img',
             onboarding: 'onboarding-preview-img',
             memoryLens: 'memorylens-preview-img'
